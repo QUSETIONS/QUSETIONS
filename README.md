@@ -2,6 +2,8 @@
 
 <h1 align="center">Hi, I'm Chenyu Zhang 👋</h1>
 
+<p align="center"><a href="https://qusetions.github.io/"><strong>Academic Homepage · 个人主页</strong> — qusetions.github.io</a></p>
+
 <h3 align="center">Medical AI | Brain Science | Multimodal Biomedical Systems | Reliable Agents</h3>
 
 <p align="center">
